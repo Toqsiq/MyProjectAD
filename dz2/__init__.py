@@ -1,0 +1,1 @@
+from .dz2_2 import choose_restaurant_table
